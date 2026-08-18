@@ -22,9 +22,18 @@ ThemeData buildAppTheme() {
       fillColor: AppColors.fieldBackground,
       labelStyle: TextStyle(color: AppColors.textSecondary),
       floatingLabelStyle: TextStyle(color: AppColors.primary, fontWeight: FontWeight.w600),
-      border: UnderlineInputBorder(borderSide: BorderSide(color: AppColors.divider)),
-      enabledBorder: UnderlineInputBorder(borderSide: BorderSide(color: AppColors.divider)),
-      focusedBorder: UnderlineInputBorder(borderSide: BorderSide(color: AppColors.primary, width: 2)),
+      border: UnderlineInputBorder(
+        borderRadius: BorderRadius.vertical(top: Radius.circular(6)),
+        borderSide: BorderSide(color: AppColors.divider),
+      ),
+      enabledBorder: UnderlineInputBorder(
+        borderRadius: BorderRadius.vertical(top: Radius.circular(6)),
+        borderSide: BorderSide(color: AppColors.divider),
+      ),
+      focusedBorder: UnderlineInputBorder(
+        borderRadius: BorderRadius.vertical(top: Radius.circular(6)),
+        borderSide: BorderSide(color: AppColors.primary, width: 2),
+      ),
       contentPadding: EdgeInsets.symmetric(horizontal: AppSpacing.md, vertical: AppSpacing.sm),
     ),
   );
