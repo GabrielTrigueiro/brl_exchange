@@ -12,7 +12,8 @@ class ExchangeRateRemoteDataSource {
       '/currentExchangeRate',
       queryParameters: {'from_symbol': fromSymbol, 'to_symbol': 'BRL'},
     );
-    return CurrentRateDto.fromJson(response.data as Map<String, dynamic>);
+    final json = response.data as Map<String, dynamic>;
+    return CurrentRateDto.fromJson(json);
   }
 
   Future<List<DailyRateDto>> getDailyRates(
@@ -27,7 +28,8 @@ class ExchangeRateRemoteDataSource {
         'days': days,
       },
     );
-    final list = (response.data as Map<String, dynamic>)['data'] as List<dynamic>;
+    final json = response.data as Map<String, dynamic>;
+    final list = json['data'] as List<dynamic>;
     return list
         .map((e) => DailyRateDto.fromJson(e as Map<String, dynamic>))
         .toList();
