@@ -331,13 +331,7 @@ class _ResultSection extends StatelessWidget {
         if (state.isLoadingHistory)
           const Center(child: CircularProgressIndicator()),
         if (state.last30Days != null)
-          ListView.builder(
-            shrinkWrap: true,
-            physics: const NeverScrollableScrollPhysics(),
-            itemCount: state.last30Days!.length,
-            itemBuilder: (context, index) =>
-                DailyRateCard(day: state.last30Days![index]),
-          ),
+          for (final day in state.last30Days!) DailyRateCard(day: day),
       ],
     );
   }

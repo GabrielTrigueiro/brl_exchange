@@ -2,6 +2,10 @@
 
 App em Flutter para consultar a cotação atual e o histórico dos últimos 30 dias de uma moeda estrangeira em relação ao Real (BRL), usando a API da Action Labs.
 
+Levei em torno de 7 horas pra fazer o projeto, não horas seguidas, dei algumas pausas pra pensar, refrescar a mente. Começei lendo a o doc do pedido, grifei o que que achei importante e segui com a estruturação das pastas usando a arquitetura clean, depois o meu método de pensamento foi analisar as requisições, o que elas pediam e o que devolviam, fui estruturando coisas básicas como dio, a questão do token nas requisições, depois fui criando modelos para receber os dados, entidades, data sources, funções para manipular os dados recebidos antes de transformar nas entidades que o app vai usar, logo depois criei repositórios, gerenciamento de estados e por fim a tela e componentes para o usuário consumindo os estados e reagindo a eles.
+
+O jeito que eu costumo trabalhar é montar a idéia com a requisição que recebo e as tecnologias que posso usar, traço um esqueleto e começo a estruturar arquivos simples primeiro pra entender o ambiente que to criando e para ir estruturando o que é pedido. Gosto de cuidar eu mesmo da parte lógica, acabo utilizando ferramentas IA como Claude para criar as interfaces de forma mais rápida que na minha opinião é a parte mais demorada do desenvolvimento, verifico a forma que foi feita a implementação e analiso se a performace ta boa e fazendo ajustes para ficar mais fiel ao resultado esperado.
+
 ## Arquitetura
 
 O projeto segue **Clean Architecture** organizada por *feature*, com as camadas `data`, `domain` e `presentation`, gerenciamento de estado via **Cubit** e injeção de dependência manual via **GetIt** .

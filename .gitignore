@@ -46,3 +46,5 @@ app.*.map.json
 
 # Contém a API key real (use dart_define.example.json como molde)
 dart_define.json
+# Widget Preview related
+.widget_preview/
